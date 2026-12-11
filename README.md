@@ -1,6 +1,3 @@
-[README.md](https://github.com/user-attachments/files/36221020/README.md)
-# -DRAGNet-Facial-Expression-Recognition
-Research Paper
 # DRAG-Net: Hybrid Attention and Grid-Graph Learning with Multi-Scale Feature Fusion for In-the-Wild Facial Expression Recognition
 
 Official code for the paper:
