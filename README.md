@@ -6,7 +6,7 @@ Official code for the paper:
 
 DRAG-Net is a compact facial expression recognition (FER) network. It refines the final 7 × 7 feature map of an ImageNet-pre-trained DenseNet-121 with two parallel branches, and then uses attention pooling instead of global average pooling. The model has **11.32 M parameters**, needs **3.23 GFLOPs** per 224 × 224 image, and runs in **27.52 ms** per image on an NVIDIA RTX 3060.
 
-![DRAG-Net architecture](figures/Figure2_DRAGNet_architecture.png)
+![DRAG-Net architecture](Figures/Figure2_DRAGNet_architecture.png)
 
 ---
 
