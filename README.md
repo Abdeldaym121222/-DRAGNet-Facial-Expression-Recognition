@@ -105,7 +105,6 @@ The datasets are **not** included in this repository. Download them from their s
 │   ├── adaptive_gamma_correction.py   # AffectNet-7 offline step 1
 │   └── dlib_face_alignment.py         # AffectNet-7 offline step 2
 ├── notebooks/
-│   ├── AffectNet7_DRAGNet.ipynb
 │   ├── FERPlus7_DRAGNet_train_test_crossdataset.ipynb
 │   ├── CKplus_subjectwise.ipynb
 │   ├── CKplus_sequence_grouped.ipynb
