@@ -2,7 +2,7 @@
 
 Official code for the paper:
 
-> M. A. Abdeldayem, H. F. A. Hamed, and A. M. Nagy. *Hybrid Attention and Grid-Graph Learning with Multi-Scale Feature Fusion for In-the-Wild Facial Expression Recognition.* Submitted to *Scientific Reports* (2026).
+> M. A. Abdeldayem, H. F. A. Hamed, and A. M. Nagy. *Hybrid Attention and Grid-Graph Learning with Multi-Scale Feature Fusion for In-the-Wild Facial Expression Recognition.* Submitted to *Scientific Reports* (2026)
 
 DRAG-Net is a compact facial expression recognition (FER) network. It refines the final 7 × 7 feature map of an ImageNet-pre-trained DenseNet-121 with two parallel branches, and then uses attention pooling instead of global average pooling. The model has **11.32 M parameters**, needs **3.23 GFLOPs** per 224 × 224 image, and runs in **27.52 ms** per image.
 
